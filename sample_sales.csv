@@ -1,0 +1,25 @@
+Date,Order ID,Product,Category,Region,Quantity,Revenue
+2026-01-04,ORD-1001,Wireless Mouse,Electronics,West,2,1198
+2026-01-12,ORD-1002,Notebook Set,Stationery,North,5,750
+2026-01-19,ORD-1003,Desk Lamp,Home,South,1,899
+2026-02-03,ORD-1004,Bluetooth Speaker,Electronics,West,2,2998
+2026-02-11,ORD-1005,Water Bottle,Home,East,4,1000
+2026-02-21,ORD-1006,Notebook Set,Stationery,North,8,1200
+2026-03-02,ORD-1007,Keyboard,Electronics,South,1,1799
+2026-03-14,ORD-1008,Desk Lamp,Home,West,3,2697
+2026-03-25,ORD-1009,Pen Pack,Stationery,East,10,500
+2026-04-05,ORD-1010,Wireless Mouse,Electronics,North,4,2396
+2026-04-16,ORD-1011,Office Chair,Home,South,1,5499
+2026-04-26,ORD-1012,Notebook Set,Stationery,West,6,900
+2026-05-03,ORD-1013,Bluetooth Speaker,Electronics,East,3,4497
+2026-05-17,ORD-1014,Water Bottle,Home,North,6,1500
+2026-05-28,ORD-1015,Pen Pack,Stationery,South,12,600
+2026-06-06,ORD-1016,Keyboard,Electronics,West,2,3598
+2026-06-15,ORD-1017,Office Chair,Home,East,2,10998
+2026-06-27,ORD-1018,Notebook Set,Stationery,North,7,1050
+2026-07-08,ORD-1019,Wireless Mouse,Electronics,South,5,2995
+2026-07-19,ORD-1020,Desk Lamp,Home,West,2,1798
+2026-07-29,ORD-1021,Pen Pack,Stationery,East,15,750
+2026-08-03,ORD-1022,Bluetooth Speaker,Electronics,North,2,2998
+2026-08-13,ORD-1023,Water Bottle,Home,South,8,2000
+2026-08-24,ORD-1024,Notebook Set,Stationery,West,9,1350
